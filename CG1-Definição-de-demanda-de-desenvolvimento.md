@@ -10,6 +10,7 @@
 * **Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto** - As etapas que serão feitas: Levantamentos de requisitos do sistema, levantamento do requisitos do software, análise, Projeto do programa, codificação, teste e a operação
 
 * **Descreva quais recursos a equipe dispõe para este desenvolvimento** - 
+
 Um ambiente de trabalho equipado com computadores, Mack books de 2017 para o desenvolvimento de software e codificação e um servidor próprio. 
 
 * **Identifique os principais critérios de qualidade para o produto** -
